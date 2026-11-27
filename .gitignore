@@ -1,2 +1,36 @@
 *.md~
 *.un~
+
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos de distribución
+build/
+dist/
+*.egg-info/
+
+# Archivos de depuración y registros
+*.log
+
+# Configuración local del entorno de desarrollo
+.vscode/
+.idea/
+
+# Archivos temporales de Windows
+Thumbs.db
+Desktop.ini
+
+# Archivos generados por pruebas
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Variables de entorno
+.env
