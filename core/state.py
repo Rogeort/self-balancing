@@ -1,7 +1,7 @@
-"""Estado independiente de la interfaz gráfica."""
+"""Estado de conexión y contadores de recepción por sesión."""
 from dataclasses import dataclass
-from datetime import datetime
 from enum import Enum
+from communication.protocol import Sample
 
 class LinkStatus(Enum):
     CLOSED = 'closed'
@@ -13,11 +13,11 @@ class LinkStatus(Enum):
 @dataclass
 class SystemState:
     status: LinkStatus = LinkStatus.CLOSED
-    rx_bytes: int = 0
-    tx_bytes: int = 0
-    last_rx: datetime | None = None
     demo: bool = False
-
-    def reset_counters(self):
-        self.rx_bytes = self.tx_bytes = 0
-        self.last_rx = None
+    rx_bytes: int = 0
+    valid: int = 0
+    invalid: int = 0
+    last_rx: float | None = None
+    last_sample: float | None = None
+    latest: Sample | None = None
+    error: str = ''
