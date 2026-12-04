@@ -1,4 +1,4 @@
-"""Coordina el hilo de recepción y el decodificador; sin dependencias de Tk."""
+"""Gestión de sesiones, eventos e historial."""
 import queue
 from collections import deque
 from communication.serial_worker import SerialWorker

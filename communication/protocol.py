@@ -1,6 +1,4 @@
-"""Decodificador de telemetría: CSV ASCII, una muestra por línea.
-Cambiar parse_line() si el firmware utiliza otro contrato.
-"""
+"""Decodificación de telemetría CSV."""
 from dataclasses import dataclass
 import math
 
@@ -22,7 +20,7 @@ def parse_line(line: bytes) -> Sample:
 
 
 class TelemetryDecoder:
-    """Reconstruye líneas fragmentadas; descarta líneas largas hasta el siguiente LF."""
+    """Reconstruye tramas y descarta líneas que exceden el límite."""
     def __init__(self, max_line=256):
         self.max_line = max_line
         self.buffer = bytearray()

@@ -1,4 +1,4 @@
-"""Hilo propietario de la conexión. Únicamente lectura de telemetría."""
+"""Recepción serial en un hilo independiente."""
 import threading
 import queue
 import time

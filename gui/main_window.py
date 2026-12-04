@@ -1,4 +1,4 @@
-"""Panel de instrumentación pasivo para el robot autoequilibrado."""
+"""Ventana principal de telemetría."""
 import time
 import tkinter as tk
 from tkinter import ttk, messagebox

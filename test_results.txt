@@ -1,0 +1,12 @@
+test_demo_and_reconnect (tests.test_communication.ControllerTests.test_demo_and_reconnect) ... ok
+test_missing_serial (tests.test_communication.ControllerTests.test_missing_serial) ... ok
+test_serial_read_only (tests.test_communication.ControllerTests.test_serial_read_only) ... ok
+test_blank (tests.test_communication.ProtocolTests.test_blank) ... ok
+test_fragmented_and_multiple (tests.test_communication.ProtocolTests.test_fragmented_and_multiple) ... ok
+test_invalid_and_recovery (tests.test_communication.ProtocolTests.test_invalid_and_recovery) ... ok
+test_demo_plot_pause_resume (tests.test_gui.GuiTests.test_demo_plot_pause_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.255s
+
+OK

@@ -1,4 +1,4 @@
-"""Estado de conexión y contadores de recepción por sesión."""
+"""Estado de conexión y métricas de recepción."""
 from dataclasses import dataclass
 from enum import Enum
 from communication.protocol import Sample

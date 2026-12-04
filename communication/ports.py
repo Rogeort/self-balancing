@@ -1,4 +1,4 @@
-"""Enumeración de puertos del sistema."""
+"""Enumeración de puertos seriales."""
 try:
     from serial.tools import list_ports
 except ImportError:
